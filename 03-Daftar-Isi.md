@@ -2,7 +2,7 @@
 
 **Halaman Judul**
 
-**Abstrak**
+**[Abstrak](https://github.com/bantenprov/yankes/wiki/02-Abstrak)**
 
 **Daftar isi**
 
