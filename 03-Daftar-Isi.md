@@ -8,7 +8,7 @@
 
 **1. [PENDAHULUAN](https://github.com/bantenprov/yankes/wiki/04-Pendahuluan)**
 
-**2. METODE PENELITIAN**
+**2. [METODE PENELITIAN](https://github.com/bantenprov/yankes/wiki/05-Metode-Penelitian)**
 
 2.1 Metode yang Digunakan
 
