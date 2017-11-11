@@ -6,7 +6,7 @@
 
 **Daftar isi**
 
-**1. PENDAHULUAN**
+**1. [PENDAHULUAN](https://github.com/bantenprov/yankes/wiki/04-Pendahuluan)**
 
 **2. METODE PENELITIAN**
 
