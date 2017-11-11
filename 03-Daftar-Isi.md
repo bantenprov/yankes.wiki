@@ -18,7 +18,7 @@
 
 2.4 Perancangan Aplikasi
 
-**3. HASIL DAN PEMBAHASAN**
+**3. [HASIL DAN PEMBAHASAN](https://github.com/bantenprov/yankes/wiki/06-Hasil-dan-Pembahasan)**
 
 3.1 KEBUTUHAN SOFTWARE DAN HARDWARE
 
