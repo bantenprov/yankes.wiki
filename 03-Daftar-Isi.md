@@ -44,4 +44,4 @@
 
 3.8 Hasil
 
-**4. PENUTUP**
+**4. [PENUTUP](https://github.com/bantenprov/yankes/wiki/07-Penutup)**
